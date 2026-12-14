@@ -1,0 +1,24 @@
+Lean v4.33.1 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Fresh project outputs, pinned Mathlib. Each listed module compiled in order, then the root.
+lean -j2 -DwarningAsError=true -o <module>.olean <module>.lean
+All SHA-256 values match the archived Lean sources after applying the described version adjustments and normalizing LF line endings.
+
+CovarianceLemma
+LowerLayer
+Cones
+MainTheorems
+'BorsukCov.borsuk_eight_le_79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_six_le_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+JungContact
+'BorsukCov.borsuk_eight_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_six_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+114ccd13eae4ce6e61bfebf8908101339597cb18307334f7b853c430760b51bc  BorsukCov.lean
+bbf56fd9dc63d394a3e25fface7a2731cdeae8be4fd6e2d7d7160c26ef2b81ba  BorsukCov/Cones.lean
+864fc4f300a303b87c94b6f47c878ad7ec8948e306d6b5741f76edb3ef3b8842  BorsukCov/CovarianceLemma.lean
+90ee2713044f89533dba221e953a64ae6c33379089951e5d8db86e71b0be940d  BorsukCov/JungContact.lean
+a19a6fce452ccf7595fc1cf3b541ba527642450490ad5e96acc6d2f3d10f0eca  BorsukCov/LowerLayer.lean
+59327754fa668db3bce48ad1a9059ac5f26e2d85a38c2823773abd3f8fbc397a  BorsukCov/MainTheorems.lean
+checked BorsukCov

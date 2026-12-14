@@ -1,0 +1,5 @@
+lean_borsuk_sources.txt -text
+*.json -text
+*.patch -text
+*.py text eol=lf
+*.lean text eol=lf

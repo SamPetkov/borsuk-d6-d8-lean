@@ -1,0 +1,20 @@
+--- a/BorsukCov/Cones.lean
++++ b/BorsukCov/Cones.lean
+@@ -147,7 +147,7 @@
+               simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hl ⊢; simpa using hl
+           have ha := hcard_eq ρ
+           have hb := hcard_eq Fin.revPerm
+-          simpa [revVec, Fin.revPerm_apply] using ha.trans hb.symm
++          rw [ha, ← hb]; congr 1
+         by_contra hne
+         rcases lt_or_gt_of_ne hne with hlt | hgt
+         · simp only [Function.comp_apply] at hlt
+@@ -232,7 +232,7 @@
+         have hsub : S'.image f ⊆ S.erase (i, j) := by
+           intro q hq
+           obtain ⟨⟨a, b⟩, hab, rfl⟩ := Finset.mem_image.mp hq
+-          simp only [S', Finset.mem_filter, Finset.mem_univ, true_and, ρ', Equiv.Perm.mul_apply] at hab
++          dsimp only [S'] at hab; rw [Finset.mem_filter] at hab; simp only [Finset.mem_univ, true_and, ρ', Equiv.Perm.mul_apply] at hab
+           have hab_ne : (Equiv.swap i j a, Equiv.swap i j b) ≠ (i, j) := by
+             intro h
+             have ha : a = j := by
