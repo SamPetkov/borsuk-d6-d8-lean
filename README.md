@@ -6,6 +6,18 @@ How many smaller pieces suffice to partition a bounded set? In dimension six the
 
 [Read the partition theorems](lean/BorsukPartitions.lean) · [Check their types](lean/CheckPartitions.lean) · [Exact arithmetic](anc/certify_exact_b6_and_b8.py)
 
+<!-- mathematical-illustration -->
+## Can we keep the top in one piece even when the disk is too wide?
+
+Start with an equilateral triangle of side one. Which points can we add without increasing its diameter? Every new point must lie within one unit of **each** corner. Lower the cut and watch the width of the enclosing disk pass one while the curved triangle inside it stays narrower at the cut.
+
+In dimensions six and eight, keeping the top in one piece requires controlling distances between points at different heights too. The proof uses the positions and weights of the points touching the enclosing ball to do this. It gives at most 27 and 79 parts respectively, each with squared diameter at most $9999/10000$ of the original squared diameter. [NerimoZ](https://github.com/NerimoZ/borsuk-two-contacts) reports smaller counts with a different construction.
+
+![A moving chord crosses a disk and a Reuleaux triangle, with bars comparing their widths to one unit.](docs/intuition/motion.gif)
+
+The bars give the widths of planar slices, illustrating why a bound on the whole disk can miss the effect of the contacts. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## How the count arises
 
 The construction splits a translated lens into an upper cap and a lower layer. Near the limiting circumradius, the contact points of a minimal enclosing ball constrain the cap through a [covariance estimate](lean/BorsukCov/CovarianceLemma.lean). The cap fits in one piece. The [lower layer](lean/BorsukCov/LowerLayer.lean) and [cone estimates](lean/BorsukCov/Cones.lean) supply 26 or 78 more.
