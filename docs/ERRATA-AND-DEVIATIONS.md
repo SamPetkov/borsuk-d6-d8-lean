@@ -1,9 +1,7 @@
 # Errata and deviations
 
-The reference is the accompanying manuscript of 14 December 2026 named in the [README](../README.md). The [statement checks](../lean/CheckStatements.lean) apply the two exported Lean bounds to the coordinate formulations in its introduction.
+**Reference** · Samuil Petkov, *Quantitative Borsuk Partitions in Dimensions Six and Eight via Contact-Point Covariance*, 14 December 2026.
 
-**0 source errata recorded · 2 documented differences.** This comparison concerns the statements above. We count a defect only when the text can be shown to assert a false statement.
+**0 reported source errors · 1 generalization.** The [coordinate applications](../lean/CheckStatements.lean) and [Euclidean applications](../lean/CheckPartitions.lean) check the two forms of the main result. The latter include the union, the number of nonempty parts, disjointness and the bound on metric diameter. The square root converts the manuscript's squared-diameter factor into a diameter factor.
 
-1. **Form of the conclusion.** The introductory partition result uses finite covers in `borsuk_six` and `borsuk_eight`. The first-set assignment in the README proves the stated partition form.
-
-2. **Scope.** The interval calculations in Section 7 have an exact arithmetic verifier separate from the Lean proof of the two uniform cover bounds.
+The [angular tolerance result](../lean/SectionSeven.lean) in Section 7 needs only coverage and the inner-product inequality. Dropping closedness and the cone property gives a slightly more general statement. It applies to all of the closed cones in the manuscript. The [42-interval arithmetic](../anc/certify_exact_b6_and_b8.py) was also checked separately in Python. These results do not establish that the proposed sphere covers in dimensions 5, 7 and 9 exist. Historical comparisons and optimality are outside the formal claims.

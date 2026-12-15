@@ -1,0 +1,30 @@
+Euclidean Borsuk partitions, dimensions six and eight
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+
+The replay started with no project .olean files. It verified all nine pinned
+dependency revisions, used a precompiled dependency cache and compiled the
+six BorsukCov modules from source. CheckStatements.lean then checked the
+two original applications. All Lean commands used -j2 -DwarningAsError=true.
+
+To reproduce the additional checks from lean/ after lake build BorsukCov, run
+
+lake env bash -e -c '
+  export LEAN_PATH="$PWD:$LEAN_PATH"
+  lean -j2 -DwarningAsError=true -o PartitionMetric.olean PartitionMetric.lean
+  lean -j2 -DwarningAsError=true -o BorsukPartitions.olean BorsukPartitions.lean
+  lean -j2 -DwarningAsError=true CheckPartitions.lean
+'
+
+SHA-256 of the three additional sources, followed by the axiom reports
+
+f2b594e041f356bc32754744a95141baa155b92912b829e62a468380fb13e4be  PartitionMetric.lean
+3052ef0171398f097da15baca9072f1352712f4b90e5106b39af8345539f3536  BorsukPartitions.lean
+2094016126f866af12d683ac9c1ff9bc50629f3a28a518ecc126efd79a4af7e9  CheckPartitions.lean
+'BorsukCov.borsuk_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.contraction_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.metric_partition_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_six_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.borsuk_eight_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked both Euclidean partition theorem applications.

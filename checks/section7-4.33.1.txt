@@ -1,0 +1,92 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+dc0b4281e9dd1a73ab622b89096d1ebf6f200edfb9c06cbf93274a9287e9c35a  Regime.lean
+9b758f5281e5de8c870d5087d12d5a299ff714b4a81dd53bd7f7932de9ece95e  Endpoint.lean
+4276b711dfd0290d41a878d09a2922183f44f5f1edf58dc0bfe8add52e1c15da  Assembly.lean
+58750c4c78335ecf9333fbb19ae934ba48251ec5112ca5719061f52d0b692813  Section7Metric.lean
+60ae3ca6389021c978455eb48e1ff3db028d61ed63681b9daa3ce3c56a7aa6ba  Bridge.lean
+e42fd9489580bf518c42e1e779908809c91283dbe324682e0af131b8e9bb8914  NumbersData.lean
+d4d52e1eed4510d9f59be9a7b8819d1aaa80f550669282ce1d041acdbd1ff6e2  Numbers5.lean
+5b163359cfbd0c8ab476150acb335ad43b0e9cce2d5187d8c903ff4903641c84  Numbers6.lean
+3710dd57368873f21acf387b879f2aaf5138a0ab02f5ff3f2328c67c9776c0a1  Numbers7.lean
+e24a643f4d73dc5c8f41c2fe35e0680cd28108738b67decae63a4f96a2adb2a7  Numbers8.lean
+4c68962df78b94b1767b74e7bd9743fe4460e9ddd3a6c8c2a8612a02c5a509ad  Numbers9.lean
+0588d9c85ea79a2afe0e04831ba6fae7f03ec355218404e69d56cb57b5206622  Numbers.lean
+175c97c177ed0b74acf31966c613569100d49c7052304d3e5f0e630627e7caba  SectionSeven.lean
+dcef905a12a094b1980f645d5c4def1f0bb655d45e30af1ae17a72406e98aea9  CheckSectionSeven.lean
+'BorsukCov.sweep_margin_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.jung_bracket_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_5_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.jung_bracket_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_6_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.jung_bracket_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_7_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.jung_bracket_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_8_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.jung_bracket_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_9_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.regime_cap_diam_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep_unit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.metric_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.partition_of_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_angular_tolerances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_partition_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_partition_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_partition_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_partition_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sweep9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.certified_partition_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay completed.
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+a590fd5dd0a2f7973a047a2a629172dae4f13cb6f81054359442aed216507849  Sphere.lean
+d9871d537a4fc1a1e156f672e608d6fd07ed2f5f75beedbaf91af729c8776386  SphereTargets.lean
+c909a7a450cc0a8317e221e7f6374ae8aa45b91545df7fc71f6abbc356c0e5c1  CheckSphereTargets.lean
+'BorsukCov.sphere_partition_of_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sphere_target_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sphere_target_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukCov.sphere_target_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay completed.
